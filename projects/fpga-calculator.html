@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FPGA Calculator Project - Patrick Kavanagh</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .project-hero {
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .project-content h1 {
+      margin: 0 0 1rem 0;
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 1.5rem 0;
+    }
+
+    .tech-tag {
+      padding: 0.4rem 0.9rem;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid var(--accent);
+      border-radius: 20px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .project-screenshot {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(59, 130, 246, 0.05));
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+    }
+
+    .project-screenshot img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    .section-divider {
+      margin: 3rem 0;
+      padding: 3rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+
+    .feature-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(17, 24, 39, 0.6));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 0.8rem 0;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .feature-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .project-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 2rem 0;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .project-header {
+        grid-template-columns: 1fr;
+      }
+
+      .project-content h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-text">Patrick Kavanagh</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Toggle menu</span>
+      <span class="burger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <a href="../index.html#projects" class="back-link">← Back to projects</a>
+
+    <section class="project-hero">
+      <div class="project-header">
+        <div class="project-content">
+          <h1>FPGA Calculator</h1>
+          <p class="kicker">Hardware Design Project</p>
+          <p style="color: var(--muted); font-size: 1.1rem; margin: 1rem 0;">
+            A fully hardware-based calculator on a Digilent Nexys-4 FPGA supporting hexadecimal input, addition, and multiplication with register-transfer level design and comprehensive verification.
+          </p>
+
+          <div class="project-meta">
+            <span class="tech-tag">Verilog</span>
+            <span class="tech-tag">FPGA</span>
+            <span class="tech-tag">RTL Design</span>
+            <span class="tech-tag">Nexys-4</span>
+          </div>
+
+          <div class="project-actions">
+            <a class="btn primary" href="../assets/Code/calculator.v" download>Download Verilog</a>
+            <a class="btn" href="../assets/documents/CalculatorReport.pdf" target="_blank">View Report</a>
+          </div>
+        </div>
+
+        <div class="project-screenshot">
+          <img src="../assets/Pictures/Calculator.png" alt="FPGA Calculator Screenshot" style="transform: rotate(180deg); max-width: 100%; height: auto; object-fit: contain;">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Key Features</h2>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Hexadecimal Input Support</h3>
+          <p>Integrated matrix keypad interface for user input, enabling hexadecimal digit entry (0-F) with intuitive hardware-based control flow management.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Arithmetic Operations</h3>
+          <p>Implemented addition and multiplication operations with result reuse capability across consecutive calculations. Hardware-based computation ensures deterministic performance.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Register-Transfer Level Design</h3>
+          <p>Designed at RTL using dedicated X, Y, and operator registers to manage operands and control flow. Clean hardware architecture enables efficient state management and operation sequencing.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Seven-Segment Display Interface</h3>
+          <p>Integrated real-time output display using seven-segment LED displays. Proper multiplexing and timing ensure clear, flicker-free numerical representation during calculations.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Comprehensive Verification</h3>
+          <p>Verified functionality using custom Verilog testbenches that simulated realistic keypress sequences and edge cases prior to hardware deployment.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Hardware Deployment</h3>
+          <p>Final design met timing constraints and was successfully demonstrated on FPGA hardware. Full integration of input/output interfaces validated on physical Nexys-4 board.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Technical Details</h2>
+
+      <div class="card">
+        <h3 style="margin-top: 0;">Implementation Highlights</h3>
+        <ul class="card-bullets">
+          <li><strong>Target Platform:</strong> Digilent Nexys-4 FPGA with Artix-7 FPGA core</li>
+          <li><strong>Design Level:</strong> Register-Transfer Level (RTL) Verilog implementation</li>
+          <li><strong>Register Architecture:</strong> Dedicated X (operand 1), Y (operand 2), and operator registers for state management</li>
+          <li><strong>Input Interface:</strong> Matrix keypad with hexadecimal digit support (0-F) and operation selection</li>
+          <li><strong>Output Interface:</strong> Seven-segment display multiplexing for real-time result visualization</li>
+          <li><strong>Verification:</strong> Comprehensive Verilog testbenches with edge case coverage and timing analysis</li>
+          <li><strong>Performance:</strong> Met timing constraints; successfully synthesized and demonstrated on hardware</li>
+        </ul>
+      </div>
+
+      <div class="card" style="margin-top: 2rem;">
+        <h3 style="margin-top: 0;">Operations Supported</h3>
+        <ul class="card-bullets">
+          <li><strong>Addition:</strong> Hexadecimal addition with overflow handling</li>
+          <li><strong>Multiplication:</strong> Hardware-accelerated multiplication with proper result width management</li>
+          <li><strong>Result Reuse:</strong> Output results can be reused as operands for chained calculations</li>
+          <li><strong>Input Range:</strong> Full hexadecimal support (0x0 to 0xFF per operand)</li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="muted small">© 2026 Patrick Kavanagh. All rights reserved.</span>
+    <a class="muted small" href="https://github.com/pkav2" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector(".nav-toggle");
+  const nav = document.querySelector("#site-nav");
+  btn?.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+</script>
+
+</body>
+</html>

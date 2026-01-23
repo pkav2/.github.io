@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patrick Kavanagh - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/Pictures/github.png" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-text">Patrick Kavanagh</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Toggle menu</span>
+      <span class="burger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="kicker">Welcome to my portfolio</p>
+        <h1 class="hero-title">Masters Student at UCD</h1>
+        <p class="hero-subtitle">Electronic and Computer Engineering</p>
+
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">View my work</a>
+          <a class="btn" href="#contact">Let's connect</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="logo-collage">
+          <img src="assets/Pictures/Python-logo-notext.png" alt="Python" />
+          <img src="assets/Pictures/cst.jpg" alt="CST Microwave Studio" />
+          <img src="assets/Pictures/github-logo-png_seeklogo-304612.png" alt="GitHub" />
+          <img src="assets/Pictures/Matlab_Logo.png" alt="MATLAB" />
+          <img src="assets/Pictures/java-logo.png" alt="Java" />
+          <img src="assets/Pictures/C++_Logo.png" alt="C++" />
+        </div>
+      </div>
+      <div class="hero-panel" aria-hidden="true">
+          <div class="panel-line"></div>
+          <div class="panel-line short"></div>
+          <div class="panel-line"></div>
+          <div class="panel-line short"></div>
+          <div class="panel-line"></div>
+        </div>
+        <div class="panel-card">
+          <div class="panel-line"></div>
+          <div class="panel-line"></div>
+          <div class="panel-line short"></div>
+          <div class="panel-line"></div>
+          <div class="panel-line short"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="card featured">
+          <div class="card-head">
+            <div>
+              <p class="chip">Masters Thesis</p>
+              <h3 class="card-title">1-Bit Reconfigurable Intelligent Surface</h3>
+            </div>
+            <span class="tag">Research</span>
+          </div>
+
+          <p class="card-desc">Design and characterization of a PIN-diode switched RIS unit cell for X-band operation with 2.53 GHz bandwidth and ~180° phase response.</p>
+
+          <ul class="card-bullets">
+            <li>CST electromagnetic simulation & design</li>
+            <li>180° phase difference with high reflectivity</li>
+            <li>MATLAB reflectarray theory & validation</li>
+          </ul>
+
+          <div class="card-actions">
+            <a class="btn small primary" href="projects/thesis-interim-report.html">View Report</a>
+            <a class="btn small ghost" href="../assets/documents/Patrick_Kavanagh_Interim_Report.pdf" target="_blank">PDF</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3 class="card-title">Backgammon</h3>
+            <span class="tag">Java</span>
+          </div>
+          <p class="card-desc">A fully-featured backgammon game implementation with complete mechanics, match play, and comprehensive testing (80%+ coverage).</p>
+          <ul class="card-bullets">
+            <li>Complete game logic with rule engine</li><li>Match play with doubling cube</li><li>80%+ JUnit test coverage</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn small" href="projects/backgammon.html">View Project</a>
+            <a class="btn small ghost" href="https://github.com/pkav2/Backgammon" target="_blank">GitHub</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3 class="card-title">FPGA Calculator</h3>
+            <span class="tag">Hardware</span>
+          </div>
+          <p class="card-desc">Hardware-only calculator on Nexys-4 FPGA with hexadecimal input, addition/multiplication, and full RTL register design verified with Verilog testbenches.</p>
+          <ul class="card-bullets">
+            <li>Register-Transfer Level design</li><li>Keypad & seven-segment interface</li><li>Comprehensive testbench verification</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn small" href="projects/fpga-calculator.html">View Project</a>
+            <a class="btn small ghost" href="assets/Code/calculator.v" download>Verilog</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3 class="card-title">Patience (Solitaire) Game</h3>
+            <span class="tag">Java</span>
+          </div>
+          <p class="card-desc">Console-based Solitaire game with full rule enforcement, flexible command parsing, score tracking, and comprehensive error handling.</p>
+          <ul class="card-bullets">
+            <li>Complete Solitaire rule implementation</li><li>Flexible command parsing system</li><li>Dynamic score & move tracking</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn small" href="projects/patience-game.html">View Project</a>
+            <a class="btn small ghost" href="https://github.com/pkav2/PatienceGame" target="_blank">GitHub</a>
+          </div>
+        </article>
+
+          <div class="card-head">       
+          
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>About Me</h2>
+        <p class="muted">Learn more about my background and skills</p>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <p class="card-desc">I'm a Masters student at University College Dublin studying Electronic and Computer Engineering. I love solving complex problems and collaborating with teams to create innovative solutions.</p>
+          <ul class="card-bullets">
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Technical Skills</h3>
+          <div class="pill-row">
+            <span class="pill">CST Simulation</span>
+            <span class="pill">MATLAB</span>
+            <span class="pill">Java</span>
+            <span class="pill">Python</span>
+            <span class="pill">C++</span>
+            <span class="pill">Web Design</span>
+            <span class="pill">Electromagnetics</span>
+            <span class="pill">ADS</span>
+            <span class="pill">Lab Debug</span>
+            <span class="pill">System Eval</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Get In Touch</h2>
+      </div>
+
+      <div class="card contact-card">
+        <p class="card-desc">I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hello, feel free to reach out!</p>
+        <div class="contact-actions">
+          <a class="btn" href="mailto:your.email@example.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/PatrickgKavanagh" target="_blank">LinkedIn</a>
+          <a class="btn" href="https://github.com/pkav2" target="_blank">GitHub</a>
+        </div>
+        <p class="muted small">© 2026 Patrick Kavanagh. All rights reserved.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="muted small"></span>
+    <a class="muted small" href="#"></a>
+  </div>
+</footer>
+
+<script>
+  // tiny menu toggle for mobile
+  const btn = document.querySelector(".nav-toggle");
+  const nav = document.querySelector("#site-nav");
+  btn?.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+</script>
+
+</body>
+</html>

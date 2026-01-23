@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patience Game Project - Patrick Kavanagh</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .project-hero {
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .project-content h1 {
+      margin: 0 0 1rem 0;
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 1.5rem 0;
+    }
+
+    .tech-tag {
+      padding: 0.4rem 0.9rem;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid var(--accent);
+      border-radius: 20px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .project-screenshot {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(59, 130, 246, 0.05));
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+    }
+
+    .project-screenshot img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    .section-divider {
+      margin: 3rem 0;
+      padding: 3rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+
+    .feature-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(17, 24, 39, 0.6));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 0.8rem 0;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .feature-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .project-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 2rem 0;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .project-header {
+        grid-template-columns: 1fr;
+      }
+
+      .project-content h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-text">Patrick Kavanagh</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Toggle menu</span>
+      <span class="burger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <a href="../index.html#projects" class="back-link">← Back to projects</a>
+
+    <section class="project-hero">
+      <div class="project-header">
+        <div class="project-content">
+          <h1>Patience (Solitaire) Game</h1>
+          <p class="kicker">Software Engineering Project</p>
+          <p style="color: var(--muted); font-size: 1.1rem; margin: 1rem 0;">
+            A fully-featured command-line Patience (Solitaire) game in Java with complete rule enforcement, flexible command parsing, dynamic score tracking, and robust error handling.
+          </p>
+
+          <div class="project-meta">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">OOP Design</span>
+            <span class="tech-tag">Command Parsing</span>
+            <span class="tech-tag">Game Logic</span>
+          </div>
+
+          <div class="project-actions">
+            <a class="btn primary" href="https://github.com/pkav2/PatienceGame" target="_blank">View Repository</a>
+          </div>
+        </div>
+
+        <div class="project-screenshot">
+          <img src="../assets/Pictures/Patience.png" alt="Patience Game Screenshot">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Key Features</h2>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Full Game State Rendering</h3>
+          <p>Console-based display of the complete game state with clear visualization of card piles, suit stacks, and available moves. Dynamic rendering updates after each user action.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Complete Rule Enforcement</h3>
+          <p>Implements full Patience (Solitaire) rules including proper card movement constraints, suit stack building, pile management, and automatic game-over detection when all cards are correctly placed.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Flexible Command Parsing</h3>
+          <p>Accepts multiple command formats for expressing moves, both explicit and inferred. Case-insensitive input handling enables intuitive user interaction with robust command validation.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Dynamic Score Tracking</h3>
+          <p>Tracks game score and move count in real-time. Score updates are calculated dynamically based on move type, providing immediate feedback on player performance.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Robust Error Handling</h3>
+          <p>Comprehensive validation of user commands with meaningful error messages for invalid inputs and illegal moves. Defensive programming prevents edge cases and maintains game integrity.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Object-Oriented Architecture</h3>
+          <p>Clean class responsibilities with readable control flow and maintainable code structure. Well-organized design supports extensibility and future enhancements to game features.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Technical Implementation</h2>
+
+      <div class="card">
+        <h3 style="margin-top: 0;">Core Functionality</h3>
+        <ul class="card-bullets">
+          <li><strong>Card Management:</strong> Complete deck representation with proper suit and rank handling</li>
+          <li><strong>Pile System:</strong> Multiple pile types with appropriate movement rules and constraints</li>
+          <li><strong>Move Validation:</strong> Comprehensive checking of move legality before execution</li>
+          <li><strong>Game State:</strong> Persistent tracking of board state across all operations</li>
+          <li><strong>Win Detection:</strong> Automatic completion detection with victory reporting</li>
+          <li><strong>User Interface:</strong> Clear, organized console display with intuitive command prompts</li>
+        </ul>
+      </div>
+
+      <div class="card" style="margin-top: 2rem;">
+        <h3 style="margin-top: 0;">Supported Operations</h3>
+        <ul class="card-bullets">
+          <li><strong>Draw Cards:</strong> Manage deck and draw pile interaction</li>
+          <li><strong>Move Between Piles:</strong> Transfer cards between working piles with rule validation</li>
+          <li><strong>Build Suit Stacks:</strong> Move cards to foundation/suit stacks when criteria are met</li>
+          <li><strong>Multiple Command Formats:</strong> Accept various user input styles for flexibility</li>
+          <li><strong>Undo Support:</strong> Track game history for move validation and potential undo operations</li>
+        </ul>
+      </div>
+
+      <div class="card" style="margin-top: 2rem;">
+        <h3 style="margin-top: 0;">Key Skills Demonstrated</h3>
+        <ul class="card-bullets">
+          <li>Java object-oriented programming with clear class hierarchies</li>
+          <li>Command parsing and input validation techniques</li>
+          <li>Defensive programming practices and edge case handling</li>
+          <li>Comprehensive software testing and verification</li>
+          <li>Game logic implementation and state management</li>
+          <li>Code maintainability and documentation standards</li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="muted small">© 2026 Patrick Kavanagh. All rights reserved.</span>
+    <a class="muted small" href="https://github.com/pkav2" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector(".nav-toggle");
+  const nav = document.querySelector("#site-nav");
+  btn?.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+</script>
+
+</body>
+</html>

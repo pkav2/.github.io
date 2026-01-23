@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backgammon Project - Patrick Kavanagh</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .project-hero {
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .project-content h1 {
+      margin: 0 0 1rem 0;
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 1.5rem 0;
+    }
+
+    .tech-tag {
+      padding: 0.4rem 0.9rem;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid var(--accent);
+      border-radius: 20px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .project-screenshot {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(59, 130, 246, 0.05));
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+    }
+
+    .project-screenshot img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    .section-divider {
+      margin: 3rem 0;
+      padding: 3rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+
+    .feature-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(17, 24, 39, 0.6));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 0.8rem 0;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .feature-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .project-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 2rem 0;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .project-header {
+        grid-template-columns: 1fr;
+      }
+
+      .project-content h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-text">Patrick Kavanagh</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Toggle menu</span>
+      <span class="burger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <a href="../index.html#projects" class="back-link">← Back to projects</a>
+
+    <section class="project-hero">
+      <div class="project-header">
+        <div class="project-content">
+          <h1>Backgammon</h1>
+          <p class="kicker">COMP41670 Group Project</p>
+          <p style="color: var(--muted); font-size: 1.1rem; margin: 1rem 0;">
+            A fully-featured backgammon implementation with complete game mechanics, match play capabilities, and comprehensive testing.
+          </p>
+
+          <div class="project-meta">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">JUnit</span>
+            <span class="tech-tag">Game Logic</span>
+            <span class="tech-tag">Group Project</span>
+          </div>
+
+          <div class="project-actions">
+            <a href="https://github.com/pkav2/Backgammon" target="_blank" class="btn primary">
+              View Repository
+            </a>
+            <span style="color: var(--muted); font-size: 0.9rem; align-self: center;">
+              Private repository available upon request
+            </span>
+          </div>
+        </div>
+
+        <div class="project-screenshot">
+          <img src="../assets/Pictures/Backgammon.jpeg" alt="Backgammon Game Screenshot">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Key Features</h2>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Core Game Loop</h3>
+          <p>Implemented complete backgammon core mechanics including player management, roll and quit commands, current-player display, perspective-flipped pip numbering, and syntax-checked command input.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Legal Moves & Rules</h3>
+          <p>Generated all legal moves after each roll and applied rule outcomes including hits and bear-off mechanics. Includes game-over detection and automated winner announcement based on backgammon rules.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Match Play System</h3>
+          <p>Extended gameplay to match play with configurable match length, score display, doubling cube with ownership tracking, double offer acceptance/refusal, and single/gammon/backgammon scoring updates.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Comprehensive Testing</h3>
+          <p>Built test harness with deterministic dice control via command input. Scripted system tests and JUnit tests achieving 80%+ code coverage per class for reliable game logic validation.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Collaborative Development</h3>
+          <p>Team delivery with split work across classes to avoid merge conflicts. Used driver-navigator pairing for code review and refactoring to ensure code quality and team cohesion.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Professional Architecture</h3>
+          <p>Clean separation of concerns with well-structured classes, clear responsibility boundaries, and maintainable code design enabling both individual contributions and collaborative enhancement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Technical Details</h2>
+
+      <div class="card">
+        <h3 style="margin-top: 0;">Implementation Highlights</h3>
+        <ul class="card-bullets">
+          <li><strong>Game State Management:</strong> Comprehensive tracking of board position, player scores, match progress, and doubling cube state</li>
+          <li><strong>Legal Move Generation:</strong> Efficient algorithm for computing all valid moves based on current board state and dice roll</li>
+          <li><strong>Rule Engine:</strong> Accurate implementation of backgammon rules including hits, bearing off, and match scoring variants</li>
+          <li><strong>Test-Driven Development:</strong> 80%+ JUnit coverage with deterministic testing capabilities for reproducible test cases</li>
+          <li><strong>User Interface:</strong> Command-line interface with clear game state display and intuitive player commands</li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="muted small">© 2026 Patrick Kavanagh. All rights reserved.</span>
+    <a class="muted small" href="https://github.com/pkav2" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector(".nav-toggle");
+  const nav = document.querySelector("#site-nav");
+  btn?.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+</script>
+
+</body>
+</html>

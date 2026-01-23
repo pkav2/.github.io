@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thesis Interim Report - Patrick Kavanagh</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .project-hero {
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .project-content h1 {
+      margin: 0 0 1rem 0;
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 1.5rem 0;
+    }
+
+    .tech-tag {
+      padding: 0.4rem 0.9rem;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid var(--accent);
+      border-radius: 20px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .project-screenshot {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(59, 130, 246, 0.05));
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+    }
+
+    .section-divider {
+      margin: 3rem 0;
+      padding: 3rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+
+    .feature-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(17, 24, 39, 0.6));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 0.8rem 0;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .feature-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .project-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 2rem 0;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .project-header {
+        grid-template-columns: 1fr;
+      }
+
+      .project-content h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-text">Patrick Kavanagh</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Toggle menu</span>
+      <span class="burger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <a href="../index.html#projects" class="back-link">← Back to projects</a>
+
+    <section class="project-hero">
+      <div class="project-header">
+        <div class="project-content">
+          <h1>1-Bit Reconfigurable Intelligent Surface Unit Cell</h1>
+          <p class="kicker">Masters Thesis - Interim Report</p>
+          <p style="color: var(--muted); font-size: 1.1rem; margin: 1rem 0;">
+            Design and characterization of a reconfigurable RIS unit cell for X-band operation featuring PIN-diode switching, CST simulation, and array-level phase control validation.
+          </p>
+
+          <div class="project-meta">
+            <span class="tech-tag">Electromagnetic Design</span>
+            <span class="tech-tag">CST Simulation</span>
+            <span class="tech-tag">MATLAB</span>
+            <span class="tech-tag">X-Band</span>
+          </div>
+
+          <div class="project-actions">
+            <a href="../assets/documents/Patrick_Kavanagh_Interim_Report.pdf" target="_blank" class="btn primary">
+              Download PDF
+            </a>
+          </div>
+        </div>
+
+        <div class="project-screenshot">
+          <div style="text-align: center; padding: 2rem;">
+            <img src="../assets/Logo/UCD_Logo.png" alt="UCD Logo" style="max-height: 150px; margin-bottom: 1.5rem; opacity: 0.9;">
+            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.3rem; color: var(--accent);">University College Dublin</h3>
+            <p style="margin: 0.5rem 0; color: var(--text); font-weight: 600;">School of Electrical & Electronic Engineering</p>
+            <p style="margin: 0.5rem 0; color: var(--muted);">Masters in Electronic and Computer Engineering</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Research Contributions</h2>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>RIS Unit Cell Design</h3>
+          <p>Designed a 1-bit reconfigurable RIS unit cell for X-band operation using a multilayer grounded patch geometry with PIN-diode switching for reflectance control.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>CST Simulation & Characterization</h3>
+          <p>Built and simulated the structure in CST, extracting reflection magnitude and phase for both diode states under normal and oblique incidence conditions.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Phase Response Achievement</h3>
+          <p>Achieved ~180° reflection phase difference over a 2.53 GHz bandwidth (8.998–11.53 GHz) with reflection magnitude above −3 dB across the operating range.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Angular Stability Analysis</h3>
+          <p>Evaluated angular stability up to 45° incidence angle, quantifying bandwidth reduction effects while maintaining high reflectivity performance characteristics.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Array-Level Phase Coding</h3>
+          <p>Performed array-level phase coding using MATLAB reflectarray theory to demonstrate off-normal scattering control for a 21 × 21 RIS configuration.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Measurement & Validation Plan</h3>
+          <p>Developed a comprehensive measurement plan including X-band waveguide validation and free-space array measurements to validate unit-cell behavior and RCS trends.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Technical Specifications</h2>
+
+      <div class="card">
+        <h3 style="margin-top: 0;">Key Achievements</h3>
+        <ul class="card-bullets">
+          <li><strong>Frequency Band:</strong> X-band (8.998–11.53 GHz) with 2.53 GHz bandwidth</li>
+          <li><strong>Phase Response:</strong> ~180° reflection phase difference between diode states</li>
+          <li><strong>Reflection Magnitude:</strong> Above −3 dB across operating bandwidth</li>
+          <li><strong>Angular Performance:</strong> Stable up to 45° incidence angle</li>
+          <li><strong>Array Size:</strong> 21 × 21 element RIS for phase control demonstration</li>
+          <li><strong>Design Tools:</strong> CST Microwave Studio for electromagnetic simulation, MATLAB for reflectarray analysis</li>
+        </ul>
+      </div>
+
+      <div class="card" style="margin-top: 2rem;">
+        <h3 style="margin-top: 0;">Academic Context</h3>
+        <p><strong>Institution:</strong> University College Dublin (UCD)</p>
+        <p><strong>Program:</strong> Masters in Electronic and Computer Engineering</p>
+        <p><strong>Research Focus:</strong> Reconfigurable Intelligent Surfaces for electromagnetic wave control and scattering engineering</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="muted small">© 2026 Patrick Kavanagh. All rights reserved.</span>
+    <a class="muted small" href="https://github.com/pkav2" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector(".nav-toggle");
+  const nav = document.querySelector("#site-nav");
+  btn?.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+</script>
+
+</body>
+</html>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html"></a>
+    <nav class="nav">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <a class="link muted" href="../index.html#projects">← Back to projects</a>
+
+  <div class="hero-card" style="margin-top:1rem;">
+    <h1 class="hero-title"></h1>
+    <p class="hero-subtitle"></p>
+
+    <div class="grid" style="margin-top:1rem;">
+      <section class="card" style="grid-column: span 12;">
+        <h2 style="margin-top:0;"></h2>
+        <p class="card-text"></p>
+      </section>
+
+      <section class="card">
+        <h3></h3>
+        <ul class="bullets">
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h3></h3>
+        <ul class="bullets">
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</main>
+
+</body>
+</html>
